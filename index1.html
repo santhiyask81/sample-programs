@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Title change</title>
+    <link rel="icon" href="images.jpg">
+</head>
+
+<style>
+    body{
+        background:lightblue;
+        
+    }
+    ul{
+       
+        position: absolute;
+    }
+
+
+
+
+</style>
+
+<body>
+<h1 id="head">Welcome To HTML</h1>  
+<button onclick="generatetext()">change text</button> 
+<button onclick="generatecolor()">change color</button><br>
+<h2>Student List</h2>
+<ul id="studentlist"></ul>
+
+<li id="output"></li>
+
+<script>
+
+function generatetext()
+{
+document.getElementById('head').innerText= "Basic HTML session"
+document.getElementById('output').innerText= "The title is changed"
+}
+
+function generatecolor(){
+    document.getElementById('head').style.color="blue"
+    document.getElementById('output').innerText="The title color is changed"
+}
+ 
+let Student =["santhiya","Roshini", "Durgadevi","Dharshini"];
+let ul= document.getElementById("studentlist");
+
+Student.forEach(function(name){
+   let li= document.createElement('li');
+    li.innerText=name;
+    ul.appendChild(li)
+});
+
+</script>
+
+</body>
+</html>

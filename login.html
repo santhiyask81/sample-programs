@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="11391413.png">
+</head>
+
+<body>
+    <center>
+    
+        <form id="login">
+     <img src="11391413.png" alt="img">
+   
+     <h1 id="H">Login</h1>
+    
+        
+     <input type="text" id="username" placeholder="Username"> 
+ 
+    <p>
+<button onclick="generatename()">save</button><br> 
+    </p>
+ 
+     <h3 id="output"></h3>
+    </form>
+    </center>
+
+
+
+    <script> 
+
+       let form =document.getElementById("login");
+       let output =document.getElementById("output");
+
+form.addEventListener("submit",function(e){
+
+    e.preventDefault()
+
+    let name = document.getElementById("username").value;
+  
+    if(name === "")
+ {
+    alert("Enter the Name");
+ }
+   else
+ { 
+    localStorage.setItem("username", name);
+    output.innerText = "Welcome  "+ name;
+ }
+});
+let savedName= localStorage.getItem("username");
+
+ if(savedName)
+ {
+    output.innerText = "Welcome back"+" " + savedName;
+ }
+
+    </script>
+</body>
+</html>

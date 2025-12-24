@@ -1,0 +1,9 @@
+body{
+   font-family: 'Times New Roman', Times, serif;
+}
+h1{
+    background: lightblue;
+}
+input{
+    width: 30%;
+}

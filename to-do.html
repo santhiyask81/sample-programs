@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do List</title>
+    <link rel="stylesheet" href="to-do.css">
+</head>
+<body>
+    <center>
+    <h1>To-Do List</h1>
+</center>
+    <input type="text" id="task">
+    <button onclick="addTask()">Add</button>
+
+<ul id="list"></ul>
+
+
+<script>
+
+   
+
+    function addTask(){
+
+         const task =document.getElementById("task").value;
+         let List= document.getElementById("list");
+
+         if(task === "")
+         {
+            alert("Enter the task");
+            return;
+         }
+
+        let li = document.createElement("li")
+        li.innerText = task;
+
+        let btn = document.createElement("button");
+        btn.innerText="Delete";
+        btn.onclick = function(){
+            list.removeChild(li);
+        };
+
+
+        li.appendChild(btn);
+        List.appendChild(li);
+
+
+
+         document.getElementById("task").value ="";
+    }
+   
+</script>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+body{
+    background:#ffdd78;
+    font-family: cursive;
+}
+
+form{
+    
+padding-top: 7%;
+padding-bottom: 7%;
+    background: #fcfbf8;
+    width: 400px;
+    height: 400px;
+    border-radius: 60px;
+    
+    color:#DBA400 ;
+}
+
+button{
+    background: #a77d01;
+    margin: auto #a77d01;
+    border-radius: 20px;
+    width: 60px;
+    height: 25px;
+    
+    
+}
+
+input{
+    border-color: #DBA400;
+    border-radius: 20px;
+    height: 18px;
+}
+img{
+    height: 100px;
+    width: 100px;
+}
